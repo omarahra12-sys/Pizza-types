@@ -186,16 +186,8 @@ h1 em, h2 em { color: var(--red); font-weight: 600; }
   .site-footer p { width: 100%; order: 3; }
 }
 
-.welcoming-text {
-  color: #c9362b;
-  font-size: 15px;
-  font-weight: bold;
-  margin-top: 15px;
-}
-
 .back-to-top {
   display: inline-block;
-  background-color: #e6e0d7;
-  color: white;
+  background-color: #e9dfd2;
   border-radius: 8px;
 }

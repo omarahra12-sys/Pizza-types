@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
   <header class="site-header">
     <a class="logo" href="#home" aria-label="Pizza Atlas home"><span class="logo-mark">P</span> PIZZA<span class="logo-light">ATLAS</span></a>
     <nav aria-label="Main navigation">
@@ -29,7 +29,8 @@
         <p class="hero-copy">From the streets of Naples to kitchens around the world, discover the history, creativity and delicious variety behind one of the world's favourite foods.</p>
         <div class="hero-actions">
           <a class="button button-red" href="#types">Explore the styles <span>→</span></a>
-          <a class="text-link" href="#history">Discover its history</a>
+          <a class="button button-red" href="#history">See the pizza history!</a>
+          <a class="text-link" href="#closing">Small note</a>
         </div>
         <div class="hero-note"><span class="note-line"></span><span>GOOD FOOD. GREAT STORIES.</span></div>
       </div>
@@ -137,14 +138,30 @@
           <div class="pizza-image"><img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=1000&q=85" alt="Calzone-style folded pizza"><span class="card-number">08</span></div>
           <div class="pizza-info"><div class="card-meta"><span>ITALY</span><span>FOLDED</span></div><h3>Calzone</h3><p>Not a flat pizza, but a folded pizza dough filled with ingredients such as cheese, tomato and vegetables, then baked until golden.</p><div class="taste-tags"><span>Folded</span><span>Filled</span></div></div>
         </article>
+
+        <article class="pizza-card">
+          <div class="pizza-image">
+            <img src="https://2.bp.blogspot.com/-jJghZLL5yPY/UPk23jv6FjI/AAAAAAAABOg/RdJKaW5zptU/s640/preparando%2Bpizza.jpg" alt="Traditional pizza makers">
+            <span class="card-number">09</span>
+          </div>
+          <div class="pizza-info">
+            <h3>Pizza Pioneers</h3>
+            <p><strong>Raffaele Esposito:</strong> Made the Margherita pizza famous.</p>
+            <p><strong>Gennaro Lombardi:</strong> Helped in introducing pizza to New York.</p>
+            <p><strong>Tom Monaghan:</strong> Enhanced pizza delivery through Domino's (the famous restaurant!).</p>
+            <div class="taste-tags">
+              <span>History</span>
+              <span>Innovation</span>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="closing">
+    <section class="closing" id="closing">
       <div class="closing-mark">✳</div>
       <p class="eyebrow eyebrow-light">THE BEST PART OF PIZZA</p>
       <h2>There is always<br><em>another slice to try.</em></h2>
-      <a class="button button-cream" href="#home">Back to the top ↑</a>
     </section>
   </main>
 
@@ -153,5 +170,6 @@
     <p>A little history. A lot of flavour.</p>
     <span>© 2026 Pizza Atlas · Made for curious pizza lovers</span>
   </footer>
+  <a href="#top" class="back-to-top">Back to top.</a>
 </body>
 </html>
